@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { Button } from '$lib/components/ui/button/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
 	import { ArrowRight, ArrowLeft } from '@lucide/svelte';
-	import Code from '$lib/components/custom/docs/Code.svelte';
+	import Code from '#lib/components/custom/docs/Code.svelte';
 
-	const tableSnippet = `import { Table, TableRow, TableHeader, TableCell } from '$lib/edra/tiptap/index.js';
+	const tableSnippet = `import { Table, TableRow, TableHeader, TableCell } from '#lib/edra/tiptap/index.js';
 
 // Table extensions are included in the default extensions list.
 // Inside your code, you can run commands on the editor instance:

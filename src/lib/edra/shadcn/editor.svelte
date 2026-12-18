@@ -10,7 +10,7 @@
 		TableRowMenu
 	} from './components/menu/index.js';
 	import { mode } from 'mode-watcher';
-	import { cn } from '$lib/utils.js';
+	import { cn } from '#lib/utils.js';
 
 	interface Props {
 		class?: string;

@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { Button } from '$lib/components/ui/button/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
 	import { ArrowRight, ArrowLeft } from '@lucide/svelte';
-	import Code from '$lib/components/custom/docs/Code.svelte';
+	import Code from '#lib/components/custom/docs/Code.svelte';
 	import { usageCode } from './code.ts';
 
-	const importCode = `import { ToC } from '$lib/edra/shadcn/index.js';`;
+	const importCode = `import { ToC } from '#lib/edra/shadcn/index.js';`;
 </script>
 
 <svelte:head>

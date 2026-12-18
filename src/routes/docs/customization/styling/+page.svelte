@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { Button } from '$lib/components/ui/button/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
 	import { ArrowLeft } from '@lucide/svelte';
-	import Code from '$lib/components/custom/docs/Code.svelte';
+	import Code from '#lib/components/custom/docs/Code.svelte';
 
 	const globalStyleExample = `/* src/routes/layout.css (Global Svelte Stylesheet) */
 h1 {

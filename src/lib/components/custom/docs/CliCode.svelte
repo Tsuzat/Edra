@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { getPackageManager, type PackageManager } from '$lib/edra/docs/packageManager.svelte.js';
+	import { getPackageManager, type PackageManager } from '#lib/edra/docs/packageManager.svelte.js';
 	import Code from './Code.svelte';
-	import * as Tabs from '$lib/components/ui/tabs/index.js';
+	import * as Tabs from '#lib/components/ui/tabs/index.js';
 
 	interface Props {
 		type:

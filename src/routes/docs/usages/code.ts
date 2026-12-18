@@ -17,7 +17,7 @@ async function handleFileUpload(file: File): Promise<string> {
 }`;
 
 export const shadcnUsageCode = `<script lang="ts">
-	import { createEditor, Edra } from '$lib/edra/shadcn/index.js';
+	import { createEditor, Edra } from '#lib/edra/shadcn/index.js';
 
 	// Simple file upload handler
 	async function handleFileUpload(file: File): Promise<string> {
@@ -53,7 +53,7 @@ export const shadcnUsageCode = `<script lang="ts">
 </div>`;
 
 export const headlessUsageCode = `<script lang="ts">
-	import { createEditor, Edra } from '$lib/edra/headless/index.js';
+	import { createEditor, Edra } from '#lib/edra/headless/index.js';
 
 	// File upload handler
 	async function handleFileUpload(file: File): Promise<string> {

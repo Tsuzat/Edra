@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { Button } from '$lib/components/ui/button/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
 	import { ArrowRight, ArrowLeft } from '@lucide/svelte';
-	import Code from '$lib/components/custom/docs/Code.svelte';
+	import Code from '#lib/components/custom/docs/Code.svelte';
 
 	const typographyCode = `import { Color, FontSize, TextStyle } from '@tiptap/extension-text-style';
 import TextAlign from '@tiptap/extension-text-align';

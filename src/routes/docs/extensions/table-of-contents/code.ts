@@ -1,5 +1,5 @@
 export const usageCode = `<script lang="ts">
-	import { ToC, createEditor, Edra } from '$lib/edra/shadcn/index.js';
+	import { ToC, createEditor, Edra } from '#lib/edra/shadcn/index.js';
 
 	const editor = createEditor();
 </script>

@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { Button } from '$lib/components/ui/button/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
 	import { ArrowLeft } from '@lucide/svelte';
-	import Code from '$lib/components/custom/docs/Code.svelte';
+	import Code from '#lib/components/custom/docs/Code.svelte';
 
 	const staticExample = `// src/lib/edra/strings.ts
 export default {
@@ -15,7 +15,7 @@ export default {
 };`;
 
 	const i18nExample = `// src/lib/edra/strings.ts
-import { m } from '$lib/i18n/messages.js'; // Example using paraglide-js
+import { m } from '#lib/i18n/messages.js'; // Example using paraglide-js
 
 // You can replace static strings with reactive functions or getters
 // depending on your i18n library.

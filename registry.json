@@ -2,6 +2,13 @@
 	"$schema": "https://shadcn-svelte.com/schema/registry.json",
 	"name": "edra",
 	"homepage": "https://edra.tsuzat.com",
+	"aliases": {
+		"components": "#lib/components",
+		"ui": "#lib/components/ui",
+		"hooks": "#lib/hooks",
+		"utils": "#lib/utils",
+		"lib": "#lib"
+	},
 	"items": [
 		{
 			"name": "edra",

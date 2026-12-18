@@ -35,7 +35,7 @@
 		TextWrap,
 		Send
 	} from '@lucide/svelte';
-	import { Button } from '$lib/components/ui/button/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
 
 	let inputTag = $state<HTMLTextAreaElement | null>(null);
 	const editor = getEditor();

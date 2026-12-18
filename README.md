@@ -47,8 +47,8 @@ Once installed, instantiating the editor is incredibly simple:
 
 ```svelte
 <script lang="ts">
-	import { createEditor, Edra } from '$lib/edra/shadcn/index.js';
-	import { updateInDB } from '$lib/db';
+	import { createEditor, Edra } from '#lib/edra/shadcn/index.js';
+	import { updateInDB } from '#lib/db';
 
 	/**
 	 * [OPTIONAL] Use this function so perform something when content is updated.

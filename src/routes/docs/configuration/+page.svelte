@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { Button } from '$lib/components/ui/button/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
 	import { ArrowRight, ArrowLeft } from '@lucide/svelte';
-	import Code from '$lib/components/custom/docs/Code.svelte';
+	import Code from '#lib/components/custom/docs/Code.svelte';
 
 	const propsInterface = `import type { Extensions } from '@tiptap/core';
 
@@ -37,7 +37,7 @@ export interface EdraEditorProps {
 	) => Promise<void>;
 }`;
 
-	const initExample = `import { createEditor, Edra } from '$lib/edra/shadcn/index.js';
+	const initExample = `import { createEditor, Edra } from '#lib/edra/shadcn/index.js';
 
 const editor = createEditor({
 	onUpdate: () => {

@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { Button } from '$lib/components/ui/button/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
 	import { ArrowRight, ArrowLeft } from '@lucide/svelte';
-	import Code from '$lib/components/custom/docs/Code.svelte';
-	import CliCode from '$lib/components/custom/docs/CliCode.svelte';
+	import Code from '#lib/components/custom/docs/Code.svelte';
+	import CliCode from '#lib/components/custom/docs/CliCode.svelte';
 	import { usageCode } from './code.ts';
 </script>
 

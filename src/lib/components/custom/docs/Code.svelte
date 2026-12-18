@@ -5,8 +5,8 @@
 	}
 	const { code, language }: Props = $props();
 
-	import { highlighter } from '$lib/components/highlighter.js';
-	import { Button } from '$lib/components/ui/button/index.js';
+	import { highlighter } from '#lib/components/highlighter.js';
+	import { Button } from '#lib/components/ui/button/index.js';
 	import { Copy } from '@lucide/svelte';
 	import type { BundledLanguage } from 'shiki';
 	import { onMount } from 'svelte';

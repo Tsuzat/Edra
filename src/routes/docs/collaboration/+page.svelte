@@ -1,7 +1,7 @@
 <script lang="ts">
-	import Code from '$lib/components/custom/docs/Code.svelte';
-	import CliCode from '$lib/components/custom/docs/CliCode.svelte';
-	import { Button } from '$lib/components/ui/button/index.js';
+	import Code from '#lib/components/custom/docs/Code.svelte';
+	import CliCode from '#lib/components/custom/docs/CliCode.svelte';
+	import { Button } from '#lib/components/ui/button/index.js';
 	import { ArrowLeft, ExternalLink } from '@lucide/svelte';
 	import { resolve } from '$app/paths';
 	import { serverCode, envCode, clientBasicCode, userUpdateCode, caveatsCode } from './code.ts';
@@ -111,7 +111,7 @@
 	<h2>7. Headless flavor</h2>
 	<p>
 		Same idea with <code>createEditor</code> from
-		<code>$lib/edra/headless/index.js</code> — also accepts
+		<code>#lib/edra/headless/index.js</code> — also accepts
 		<code>{`{ collaborative: true, extensions: [...] }`}</code>.
 	</p>
 

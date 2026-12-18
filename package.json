@@ -36,6 +36,10 @@
 	"svelte": "./dist/index.js",
 	"types": "./dist/index.d.ts",
 	"type": "module",
+	"imports": {
+		"#lib": "./src/lib",
+		"#lib/*": "./src/lib/*"
+	},
 	"exports": {
 		".": {
 			"types": "./dist/index.d.ts",
@@ -49,14 +53,14 @@
 		"@eslint/js": "^10.0.1",
 		"@internationalized/date": "^3.12.3",
 		"@lucide/svelte": "^1.30.0",
-		"@sveltejs/adapter-vercel": "^6.3.4",
-		"@sveltejs/kit": "^2.70.2",
+		"@sveltejs/adapter-vercel": "^7.0.5",
+		"@sveltejs/kit": "^3.5.3",
 		"@sveltejs/package": "^2.5.8",
 		"@sveltejs/vite-plugin-svelte": "^7.3.0",
 		"@tailwindcss/vite": "^4.3.3",
 		"@types/node": "^24.13.3",
-		"@vercel/analytics": "^2.0.1",
-		"@vercel/speed-insights": "^2.0.0",
+		"@vercel/analytics": "^2.1.0-canary.6",
+		"@vercel/speed-insights": "^2.1.1",
 		"@vitest/browser-playwright": "^4.1.10",
 		"bits-ui": "^2.18.1",
 		"clsx": "^2.1.1",
@@ -72,7 +76,7 @@
 		"publint": "^0.3.23",
 		"shadcn-svelte": "^1.5.0",
 		"shiki": "^4.4.2",
-		"svelte": "^5.56.8",
+		"svelte": "^5.61.1",
 		"svelte-check": "^4.7.5",
 		"svelte-sonner": "^1.1.1",
 		"tailwind-merge": "^3.6.0",

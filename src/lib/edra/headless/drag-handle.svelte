@@ -29,7 +29,7 @@
 	import { commands, type EdraCommand } from '../commands/index.js';
 	import { quickcolors } from '../utils.js';
 	import { getEditor, useEditorTransaction } from '../tiptap/index.ts';
-	import { cn } from '$lib/utils.js';
+	import { cn } from '#lib/utils.js';
 
 	interface Props {
 		type?: 'simple' | 'extended';

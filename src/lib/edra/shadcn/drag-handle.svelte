@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { autoPlacement } from '@floating-ui/dom';
-	import { Button } from '$lib/components/ui/button/index.js';
-	import * as DropdownMenu from '$lib/components/ui/dropdown-menu/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import * as DropdownMenu from '#lib/components/ui/dropdown-menu/index.js';
 	import { Braces, Sparkles, TextAlignCenter } from '@lucide/svelte';
 	import Clipboard from '@lucide/svelte/icons/clipboard';
 	import Duplicate from '@lucide/svelte/icons/copy';
@@ -19,7 +19,7 @@
 	import { commands, type EdraCommand } from '../commands/index.ts';
 	import { quickcolors } from '../utils.ts';
 	import { getEditor, useEditorTransaction } from '../tiptap/index.ts';
-	import { cn } from '$lib/utils.js';
+	import { cn } from '#lib/utils.js';
 
 	interface Props {
 		type?: 'simple' | 'extended';

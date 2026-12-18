@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Root, Trigger, Content, Item } from '../primitives/dropdown/index.ts';
-	import { cn } from '$lib/utils.js';
+	import { cn } from '#lib/utils.js';
 	import AlignCenter from '@lucide/svelte/icons/text-align-center';
 	import AlignLeft from '@lucide/svelte/icons/text-align-start';
 	import AlignRight from '@lucide/svelte/icons/text-align-end';

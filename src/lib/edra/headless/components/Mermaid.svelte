@@ -3,7 +3,7 @@
 	import type { NodeViewProps } from '@tiptap/core';
 	import mermaid from 'mermaid';
 	import { Tabs, TabsList, TabsTrigger } from '../primitives/tabs/index.ts';
-	import { cn } from '$lib/utils.js';
+	import { cn } from '#lib/utils.js';
 	import Workflow from '@lucide/svelte/icons/workflow';
 	import Pencil from '@lucide/svelte/icons/pencil';
 	import Copy from '@lucide/svelte/icons/copy';

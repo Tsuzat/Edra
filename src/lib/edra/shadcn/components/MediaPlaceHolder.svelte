@@ -1,11 +1,11 @@
 <script lang="ts">
-	import { Button } from '$lib/components/ui/button/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
 	import { NodeViewWrapper } from '../../tiptap/index.js';
 	import { AudioLines, Video, Image, CodeXml } from '@lucide/svelte';
 	import { type NodeViewProps } from '@tiptap/core';
-	import * as Popover from '$lib/components/ui/popover/index.js';
-	import * as Tabs from '$lib/components/ui/tabs/index.js';
-	import { Input } from '$lib/components/ui/input/index.js';
+	import * as Popover from '#lib/components/ui/popover/index.js';
+	import * as Tabs from '#lib/components/ui/tabs/index.js';
+	import { Input } from '#lib/components/ui/input/index.js';
 
 	const { editor, node }: NodeViewProps = $props();
 	let open = $state(false);

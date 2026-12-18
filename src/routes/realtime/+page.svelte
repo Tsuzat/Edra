@@ -1,22 +1,22 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { createEditor, Edra } from '$lib/edra/shadcn/index.js';
-	import { Button } from '$lib/components/ui/button/index.js';
-	import { Input } from '$lib/components/ui/input/index.js';
-	import * as Dialog from '$lib/components/ui/dialog/index.js';
-	import * as Popover from '$lib/components/ui/popover/index.js';
+	import { createEditor, Edra } from '#lib/edra/shadcn/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import { Input } from '#lib/components/ui/input/index.js';
+	import * as Dialog from '#lib/components/ui/dialog/index.js';
+	import * as Popover from '#lib/components/ui/popover/index.js';
 	import { ArrowLeft, BookOpen, Pencil, Radio, Shuffle, Users } from '@lucide/svelte';
-	import { cn, getRandomColor, getRandomName } from '$lib/utils.js';
-	import ToggleMode from '$lib/components/custom/ToggleMode.svelte';
-	import { browser } from '$app/environment';
-	import { Skeleton } from '$lib/components/ui/skeleton/index.js';
+	import { cn, getRandomColor, getRandomName } from '#lib/utils.js';
+	import ToggleMode from '#lib/components/custom/ToggleMode.svelte';
+	import { browser } from '$app/env';
+	import { Skeleton } from '#lib/components/ui/skeleton/index.js';
 	import './page.css';
-	import type { Editor } from '$lib/edra/tiptap/index.js';
+	import type { Editor } from '#lib/edra/tiptap/index.js';
 	import { HocuspocusProvider } from '@hocuspocus/provider';
 	import { Doc } from 'yjs';
 	import Collaboration from '@tiptap/extension-collaboration';
 	import CollaborationCaret from '@tiptap/extension-collaboration-caret';
-	import { PUBLIC_REALTIME_URL } from '$env/static/public';
+	import { PUBLIC_REALTIME_URL } from '$app/env/public';
 
 	const USER_STORAGE_KEY = 'edra-realtime-user';
 	const ROOM_NAME = 'edra:demoroom';

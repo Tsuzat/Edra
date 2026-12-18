@@ -20,14 +20,14 @@ PUBLIC_REALTIME_URL=ws://localhost:8787
 # In production, use wss://your-hocuspocus-host`;
 
 export const clientBasicCode = `<script lang="ts">
-  import { browser } from '$app/environment';
-  import { createEditor, Edra } from '$lib/edra/shadcn/index.js';
+  import { browser } from '$app/env';
+  import { createEditor, Edra } from '#lib/edra/shadcn/index.js';
   import { HocuspocusProvider } from '@hocuspocus/provider';
   import { Doc } from 'yjs';
   import Collaboration from '@tiptap/extension-collaboration';
   import CollaborationCaret from '@tiptap/extension-collaboration-caret';
-  import type { Editor } from '$lib/edra/tiptap/index.js';
-  import { PUBLIC_REALTIME_URL } from '$env/static/public';
+  import type { Editor } from '#lib/edra/tiptap/index.js';
+  import { PUBLIC_REALTIME_URL } from '$app/env/public';
 
   let editor = $state.raw<Editor>();
   let provider: HocuspocusProvider | undefined;

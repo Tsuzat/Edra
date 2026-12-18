@@ -1,11 +1,11 @@
 <script lang="ts">
-	import AppSidebar from '$lib/components/custom/AppSidebar.svelte';
-	import * as Sidebar from '$lib/components/ui/sidebar/index.js';
-	import ToggleMode from '$lib/components/custom/ToggleMode.svelte';
-	import { Button } from '$lib/components/ui/button/index.js';
+	import AppSidebar from '#lib/components/custom/AppSidebar.svelte';
+	import * as Sidebar from '#lib/components/ui/sidebar/index.js';
+	import ToggleMode from '#lib/components/custom/ToggleMode.svelte';
+	import { Button } from '#lib/components/ui/button/index.js';
 	import './layout.css';
 
-	import { initPackageManager } from '$lib/edra/docs/packageManager.svelte.js';
+	import { initPackageManager } from '#lib/edra/docs/packageManager.svelte.js';
 
 	let { children } = $props();
 

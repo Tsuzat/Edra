@@ -1,9 +1,9 @@
 <script lang="ts">
-	import * as Sidebar from '$lib/components/ui/sidebar/index.js';
+	import * as Sidebar from '#lib/components/ui/sidebar/index.js';
 	import type { ComponentProps } from 'svelte';
 	import { page } from '$app/state';
 	import { resolve } from '$app/paths';
-	import { getKeyboardShortcut } from '$lib/edra/utils.js';
+	import { getKeyboardShortcut } from '#lib/edra/utils.js';
 	import { ArrowLeft, Search } from '@lucide/svelte';
 	import { openSearch } from './docs/Search.svelte';
 	import { Button } from '../ui/button/index.ts';

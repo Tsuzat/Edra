@@ -1,4 +1,4 @@
-export const providerCode = `import { createEditor } from '$lib/edra/shadcn/index.js';
+export const providerCode = `import { createEditor } from '#lib/edra/shadcn/index.js';
 
 async function callAI(
 	prompt: string,

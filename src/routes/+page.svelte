@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import ToggleMode from '$lib/components/custom/ToggleMode.svelte';
-	import { createEditor, Edra, type Content } from '$lib/edra/shadcn/index.js';
+	import ToggleMode from '#lib/components/custom/ToggleMode.svelte';
+	import { createEditor, Edra, type Content } from '#lib/edra/shadcn/index.js';
 	import { onMount } from 'svelte';
-	import * as DropdownMenu from '$lib/components/ui/dropdown-menu/index.js';
-	import { Button } from '$lib/components/ui/button/index.js';
+	import * as DropdownMenu from '#lib/components/ui/dropdown-menu/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
 	import {
 		ChevronDown,
 		FileText,
@@ -17,14 +17,14 @@
 		Coffee,
 		Play
 	} from '@lucide/svelte';
-	import Github from '$lib/components/custom/icons/Github.svelte';
-	import { getKeyboardShortcut } from '$lib/edra/utils.js';
-	import * as Tabs from '$lib/components/ui/tabs/index.js';
-	import Code from '$lib/components/custom/docs/Code.svelte';
+	import Github from '#lib/components/custom/icons/Github.svelte';
+	import { getKeyboardShortcut } from '#lib/edra/utils.js';
+	import * as Tabs from '#lib/components/ui/tabs/index.js';
+	import Code from '#lib/components/custom/docs/Code.svelte';
 	import { exampleCode } from './code.ts';
-	import { cn } from '$lib/utils.js';
-	import { DotPattern } from '$lib/components/magic/dot-pattern/index.js';
-	import { openSearch } from '$lib/components/custom/docs/Search.svelte';
+	import { cn } from '#lib/utils.js';
+	import { DotPattern } from '#lib/components/magic/dot-pattern/index.js';
+	import { openSearch } from '#lib/components/custom/docs/Search.svelte';
 	import sampleContent from './sample-content.ts';
 	import { getGithubStars } from './data.remote.ts';
 

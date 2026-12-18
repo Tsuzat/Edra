@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import ToggleMode from '$lib/components/custom/ToggleMode.svelte';
-	import { createEditor, Edra, type Content } from '$lib/edra/shadcn/index.js';
+	import ToggleMode from '#lib/components/custom/ToggleMode.svelte';
+	import { createEditor, Edra, type Content } from '#lib/edra/shadcn/index.js';
 	import { onMount } from 'svelte';
-	import { Button } from '$lib/components/ui/button/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
 	import { ArrowLeft } from '@lucide/svelte';
 
 	let words = $state(0);
